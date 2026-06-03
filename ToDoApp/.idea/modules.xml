@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../EtfPremiumTracking/.idea/EtfPremiumTracking.iml" filepath="$PROJECT_DIR$/../EtfPremiumTracking/.idea/EtfPremiumTracking.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/ToDoApp.iml" filepath="$PROJECT_DIR$/.idea/ToDoApp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../newapp/.idea/newapp.iml" filepath="$PROJECT_DIR$/../newapp/.idea/newapp.iml" />
+    </modules>
+  </component>
+</project>

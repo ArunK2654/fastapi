@@ -27,6 +27,8 @@ HMAC_SHA256(
     base64(header) + "." + base64(payload),
     SECRET_KEY
 )
+
+For seckret key generation: openssl rand -base64 32
 '''
 
 SECRET_KEY = 'ca83869203186257e0f4a27d20a7c866eb80120c1195efbdfa9fe937b97b0deb'
